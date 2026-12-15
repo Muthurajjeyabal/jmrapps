@@ -92,6 +92,12 @@
   .contact-links a{display:flex;justify-content:space-between;align-items:center;text-decoration:none;border:1px solid rgba(255,255,255,.14);padding:14px 16px;color:#fff}
   .contact-links a:hover{border-color:var(--gold);color:var(--gold)}
   .contact-links span{color:#A8B2C3;font-size:13px}
+
+  .founder{display:grid;grid-template-columns:120px 1fr;gap:24px;align-items:center;margin:28px 0 40px;background:var(--white);border:1px solid var(--line);padding:24px;}
+  @media (max-width:860px){
+    .founder{grid-template-columns:1fr;text-align:center;}
+    .founder img{margin:0 auto;}
+  }
   footer{padding:28px 0 40px;color:var(--muted);font-size:13.5px}
   .foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:22px}
   @media (max-width:860px){
@@ -118,12 +124,12 @@
       </span>
     </a>
     <nav class="links">
-      <a href="#products">Products</a>
+      <a href="#products">Work</a>
       <a href="#about">Who we are</a>
       <a href="#others">Others</a>
       <a href="#contact">Contact</a>
     </nav>
-    <a class="btn btn-gold" href="#products">View products</a>
+    <a class="btn btn-gold" href="#products">See work</a>
     <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
   </div>
 </header>
@@ -133,7 +139,7 @@
     <strong>JMR Apps</strong>
     <button class="burger" id="close" aria-label="Close"><span></span><span></span></button>
   </div>
-  <a href="#products">Products</a>
+  <a href="#products">Work</a>
   <a href="#about">Who we are</a>
   <a href="#others">Others</a>
   <a href="#contact">Contact</a>
@@ -141,13 +147,13 @@
 
 <section class="hero">
   <div class="wrap">
-    <div class="kicker">JMR Apps</div>
-    <h1>Collect today’s dues. Clear the waiting room. Send the bill before you close.</h1>
-    <p class="lead">Operators stop chasing paper registers. Clinics stop shouting token numbers. Shops send a GST invoice from the same list they quoted from.</p>
-    <div class="proof"><b>In use now</b> 3 cable operators &nbsp;·&nbsp; 3,500 subscriber homes &nbsp;·&nbsp; collections run every morning</div>
+    <div class="kicker">Portfolio</div>
+    <h1>Software I built for problems I actually had.</h1>
+    <p class="lead">Cable billing, hospital queues, GST invoicing, permits — tools written because the work needed them. Some are in daily use. Some are experiments. All of them are here.</p>
+    <div class="proof"><b>In use</b> Smart Cable Manager · 3 operators · 3,500 homes</div>
     <div class="hero-actions">
-      <a class="btn btn-white" href="#products">See the three products</a>
-      <a class="btn btn-line" href="#contact" style="color:#fff;border-color:rgba(255,255,255,.3)">Talk on WhatsApp</a>
+      <a class="btn btn-white" href="#products">See the work</a>
+      <a class="btn btn-line" href="#contact" style="color:#fff;border-color:rgba(255,255,255,.3)">Get in touch</a>
     </div>
     <div class="hero-meta">
       <div><strong>3</strong><span>operators running Smart Cable Manager today</span></div>
@@ -159,42 +165,42 @@
 
 <section class="block" id="products">
   <div class="wrap">
-    <div class="badge">The Smart line</div>
-    <h2 class="h2">Three products we stand behind.</h2>
-    <p class="lede">Same method in each: see the friction at the counter, build the smallest tool that removes it, then keep it running.</p>
+    <div class="badge">Selected work</div>
+    <h2 class="h2">Things I’ve built.</h2>
+    <p class="lede">Not a product catalogue. Projects that came out of real work — some still running every day.</p>
     <div class="pillars">
       <article class="pillar">
-        <div class="no">01 · Operators</div>
+        <div class="no">01</div>
         <h3>Smart Cable Manager</h3>
-        <p>Billing, collections, box stock, and a collector app for local cable networks.</p>
+        <p>Cable billing, collections, STB inventory and collector management. Built for operators who still run paper registers.</p>
         <ul>
-          <li>Live on 3 operator networks</li>
-          <li>3,500 subscriber homes billed through it</li>
-          <li>WhatsApp dues, STB stock, month-end bills</li>
+          <li>Problem: month-end bills and field collections took hours</li>
+          <li>Live on 3 operator networks · 3,500 homes</li>
+          <li>WhatsApp dues, box stock, month-end generation</li>
         </ul>
-        <a class="btn btn-gold" href="https://muthurajjeyabal.github.io/smart-cable-manager/" target="_blank" rel="noopener">Open Cable Manager</a>
+        <a class="btn btn-gold" href="https://muthurajjeyabal.github.io/smart-cable-manager/" target="_blank" rel="noopener">Open →</a>
       </article>
       <article class="pillar">
-        <div class="no">02 · Clinics</div>
+        <div class="no">02</div>
         <h3>Smart Queue</h3>
-        <p>Reception, doctor, and patient see the same live token and wait time. No paper tokens.</p>
+        <p>Hospital token and patient queue management. Reception, doctor and patient views stay in sync.</p>
         <ul>
-          <li>Browser-based — no app for patients</li>
-          <li>Built for a small clinic first</li>
-          <li>Separate site: smarthospitalqueue.com</li>
+          <li>Problem: waiting rooms waste the morning on paper tokens</li>
+          <li>Browser-based — no install for patients</li>
+          <li>Live token, ETA, emergency priority</li>
         </ul>
-        <a class="btn btn-gold" href="https://www.smarthospitalqueue.com" target="_blank" rel="noopener">Open Smart Queue</a>
+        <a class="btn btn-gold" href="https://www.smarthospitalqueue.com" target="_blank" rel="noopener">Open →</a>
       </article>
       <article class="pillar">
-        <div class="no">03 · Small business</div>
+        <div class="no">03</div>
         <h3>Smart Business Suite</h3>
-        <p>Quotation, invoice, receipt, and expense — one login, one customer list, GST-ready.</p>
+        <p>Quotation, invoice, receipt and expense management in one place. GST-ready for shops and contractors.</p>
         <ul>
-          <li>WhatsApp quotes and UPI payment links</li>
-          <li>Sales minus expenses = profit</li>
-          <li>Built for shops and contractors</li>
+          <li>Problem: quotes, bills and expenses lived in different notebooks</li>
+          <li>WhatsApp share + UPI payment links</li>
+          <li>Sales − Expenses = profit automatically</li>
         </ul>
-        <a class="btn btn-gold" href="https://muthurajjeyabal.github.io/Smart-invoice-/" target="_blank" rel="noopener">Open Business Suite</a>
+        <a class="btn btn-gold" href="https://muthurajjeyabal.github.io/Smart-invoice-/" target="_blank" rel="noopener">Open →</a>
       </article>
     </div>
   </div>
@@ -202,9 +208,16 @@
 
 <section class="block" id="about" style="padding-top:0">
   <div class="wrap">
-    <div class="badge">Who built this</div>
-    <h2 class="h2">A company page, so you know who answers the phone.</h2>
-    <p class="lede">If you are considering any Smart product, you will ask who is behind it. This site exists for that question.</p>
+    <div class="badge">Founder</div>
+    <h2 class="h2">Who builds this.</h2>
+    <div class="founder" style="display:grid;grid-template-columns:120px 1fr;gap:24px;align-items:center;margin:28px 0 40px;background:var(--white);border:1px solid var(--line);padding:24px;">
+      <img src="assets/founder.jpg" alt="Muthuraj Jeyabal" style="width:120px;height:120px;object-fit:cover;border-radius:4px;">
+      <div>
+        <h3 style="font-size:22px;margin-bottom:4px;">Muthuraj Jeyabal</h3>
+        <div style="color:var(--gold-2);font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:8px;">Founder & Product Builder — JMR Apps</div>
+        <p style="color:var(--muted);margin:0;">Building practical digital solutions for businesses through technology, automation and real-world problem solving. Cable operator since 1998. Software written to save time on the ground.</p>
+      </div>
+    </div>
     <div class="about-grid">
       <div>
         <div class="rule"></div>
@@ -295,7 +308,7 @@
 
 <footer>
   <div class="wrap foot">
-    <div>© 2026 JMR Apps. Smart Cable · Smart Queue · Smart Business Suite.</div>
+    <div>© 2026 Muthuraj Jeyabal · JMR Apps</div>
     <div>jmrapps.com</div>
   </div>
 </footer>
