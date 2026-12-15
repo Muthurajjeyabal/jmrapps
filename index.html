@@ -66,6 +66,10 @@
   .lede{color:var(--muted);max-width:42em;margin-top:12px;font-size:17px}
   .badge{display:inline-block;border:1px solid #d7c7a1;color:var(--gold-2);font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:5px 9px;margin-bottom:14px}
   .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+
+  .pillar{transition:all .2s ease}
+  .pillar:hover{box-shadow:0 12px 30px rgba(11,28,58,.08);transform:translateY(-3px)}
+  .preview{width:100%;height:140px;object-fit:cover;border-radius:2px;margin-bottom:16px;border:1px solid var(--line)}
   .pillar{background:var(--white);border:1px solid var(--line);padding:28px 24px;display:flex;flex-direction:column;min-height:320px}
   .pillar:hover{border-color:#c9c3b5}
   .pillar .no{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-2);font-weight:700}
@@ -105,7 +109,7 @@
     .burger{display:block}
     .hero{padding:64px 0 56px}
     .hero-meta,.pillars,.about-grid,.contact-box,.other-list{grid-template-columns:1fr}
-    .hero-meta div{padding:16px 0 0}
+    .hero-meta div{padding:16px}
     .other-list a{grid-template-columns:1fr auto}
     .other-list .cat{display:none}
     .contact-box{padding:40px 24px}
@@ -170,6 +174,7 @@
     <p class="lede">Not a product catalogue. Projects that came out of real work — some still running every day.</p>
     <div class="pillars">
       <article class="pillar">
+        <img class="preview" src="assets/preview-cable.jpg" alt="Smart Cable Manager dashboard">
         <div class="no">01</div>
         <h3>Smart Cable Manager</h3>
         <p>Cable billing, collections, STB inventory and collector management. Built for operators who still run paper registers.</p>
@@ -178,9 +183,10 @@
           <li>Live on 3 operator networks · 3,500 homes</li>
           <li>WhatsApp dues, box stock, month-end generation</li>
         </ul>
-        <a class="btn btn-gold" href="https://muthurajjeyabal.github.io/smart-cable-manager/" target="_blank" rel="noopener">Open →</a>
+        <a class="btn btn-gold" href="https://muthurajjeyabal.github.io/smart-cable-manager/" target="_blank" rel="noopener">View Live System →</a>
       </article>
       <article class="pillar">
+        <img class="preview" src="assets/preview-queue.jpg" alt="Smart Queue live token screen">
         <div class="no">02</div>
         <h3>Smart Queue</h3>
         <p>Hospital token and patient queue management. Reception, doctor and patient views stay in sync.</p>
@@ -189,9 +195,10 @@
           <li>Browser-based — no install for patients</li>
           <li>Live token, ETA, emergency priority</li>
         </ul>
-        <a class="btn btn-gold" href="https://www.smarthospitalqueue.com" target="_blank" rel="noopener">Open →</a>
+        <a class="btn btn-gold" href="https://www.smarthospitalqueue.com" target="_blank" rel="noopener">Try Token Demo →</a>
       </article>
       <article class="pillar">
+        <img class="preview" src="assets/preview-business.jpg" alt="Smart Business Suite invoice screen">
         <div class="no">03</div>
         <h3>Smart Business Suite</h3>
         <p>Quotation, invoice, receipt and expense management in one place. GST-ready for shops and contractors.</p>
@@ -200,7 +207,7 @@
           <li>WhatsApp share + UPI payment links</li>
           <li>Sales − Expenses = profit automatically</li>
         </ul>
-        <a class="btn btn-gold" href="https://muthurajjeyabal.github.io/Smart-invoice-/" target="_blank" rel="noopener">Open →</a>
+        <a class="btn btn-gold" href="https://muthurajjeyabal.github.io/Smart-invoice-/" target="_blank" rel="noopener">Create Sample Bill →</a>
       </article>
     </div>
   </div>
@@ -210,12 +217,12 @@
   <div class="wrap">
     <div class="badge">Founder</div>
     <h2 class="h2">Who builds this.</h2>
-    <div class="founder" style="display:grid;grid-template-columns:120px 1fr;gap:24px;align-items:center;margin:28px 0 40px;background:var(--white);border:1px solid var(--line);padding:24px;">
+    <div class="founder">
       <img src="assets/founder.jpg" alt="Muthuraj Jeyabal" style="width:120px;height:120px;object-fit:cover;border-radius:4px;">
       <div>
         <h3 style="font-size:22px;margin-bottom:4px;">Muthuraj Jeyabal</h3>
         <div style="color:var(--gold-2);font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:8px;">Founder & Product Builder — JMR Apps</div>
-        <p style="color:var(--muted);margin:0;">Building practical digital solutions for businesses through technology, automation and real-world problem solving. Cable operator since 1998. Software written to save time on the ground.</p>
+        <p style="color:var(--muted);margin:0;">Building practical digital solutions for businesses through technology, automation and real-world problem solving. Cable operator since 1998. Also built lifting and permit tools from field engineering work. Software written to save time.</p>
       </div>
     </div>
     <div class="about-grid">
@@ -298,7 +305,7 @@
       </div>
       <div class="contact-links">
         <a href="mailto:hello@jmrapps.com">hello@jmrapps.com <span>Email</span></a>
-        <a href="https://wa.me/919597899960" target="_blank" rel="noopener">+91 95978 99960 <span>WhatsApp</span></a>
+        <a href="https://wa.me/919597899960?text=Hi%20Muthuraj,%20I%20saw%20JMR%20Apps%20and%20want%20to%20enquire%20about%20your%20software." target="_blank" rel="noopener">+91 95978 99960 <span>WhatsApp</span></a>
         <a href="https://maps.google.com/?q=65,+Design+Nagar+2nd+Street,+S.Alangulam,+Madurai+625017" target="_blank" rel="noopener">65, Design Nagar 2nd Street, S.Alangulam, Madurai 625017 <span>Office</span></a>
         <a href="https://www.smarthospitalqueue.com" target="_blank" rel="noopener">smarthospitalqueue.com <span>Smart Queue</span></a>
       </div>
